@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+/* Design tokens do produto. O frontend-dev preenche com a identidade visual
+   informada pelo Mor. Nunca cor solta no JSX — sempre token. */
+@theme {
+  --color-brand-50: #f5f7fa;
+  --color-brand-500: #2563eb;
+  --color-brand-900: #0a2540;
+
+  --font-display: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
